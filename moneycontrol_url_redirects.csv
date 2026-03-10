@@ -1,0 +1,9 @@
+SourceURL,Status,FinalURL,RedirectCount,RedirectChain
+https://www.moneycontrol.com/monitoring/mc_user_entitlements.php?user_token=<TOKEN>&classic=true,200,https://www.moneycontrol.com/monitoring/mc_user_entitlements.php?user_token=%3CTOKEN%3E&classic=true,0,https://www.moneycontrol.com/monitoring/mc_user_entitlements.php?user_token=%3CTOKEN%3E&classic=true
+https://www.moneycontrol.com/news/business/markets/,200,https://www.moneycontrol.com/news/business/markets/,0,https://www.moneycontrol.com/news/business/markets/
+https://www.moneycontrol.com/pro-top-stories,200,https://www.moneycontrol.com/pro-top-stories,0,https://www.moneycontrol.com/pro-top-stories
+https://www.moneycontrol.com/markets/earnings/,200,https://www.moneycontrol.com/markets/earnings/,0,https://www.moneycontrol.com/markets/earnings/
+https://www.moneycontrol.com/stocks/results/,503,https://www.moneycontrol.com/stocks/results/,0,https://www.moneycontrol.com/stocks/results/
+https://www.moneycontrol.com/stocks/market-stats/top-gainers-nse/,200,https://www.moneycontrol.com/stocks/market-stats/top-gainers-nse/,0,https://www.moneycontrol.com/stocks/market-stats/top-gainers-nse/
+https://www.moneycontrol.com/portfolio,503,https://www.moneycontrol.com/portfolio,0,https://www.moneycontrol.com/portfolio
+https://www.moneycontrol.com/portfolio/watchlist,503,https://www.moneycontrol.com/portfolio/watchlist,0,https://www.moneycontrol.com/portfolio/watchlist

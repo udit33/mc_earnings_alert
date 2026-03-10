@@ -1,0 +1,56 @@
+{
+  "capital_start": 100000.0,
+  "realized_pnl": 0.0,
+  "trades": [
+    {
+      "created_date": "2026-02-25",
+      "symbol": "TCS",
+      "entry": 3356.7,
+      "sl": 2561.3,
+      "target": 4947.5,
+      "qty": 1,
+      "status": "pending",
+      "last_ltp": 2510.7
+    },
+    {
+      "created_date": "2026-02-26",
+      "symbol": "OIL",
+      "entry": 525.05,
+      "sl": 446.0,
+      "target": 683.15,
+      "qty": 18,
+      "status": "pending",
+      "last_ltp": 464.5
+    },
+    {
+      "created_date": "2026-03-02",
+      "symbol": "OIL",
+      "entry": 525.05,
+      "sl": 446.0,
+      "target": 683.15,
+      "qty": 18,
+      "status": "pending",
+      "last_ltp": 464.5
+    },
+    {
+      "created_date": "2026-03-04",
+      "symbol": "GAIL",
+      "entry": 171.8,
+      "sl": 163.5,
+      "target": 188.4,
+      "qty": 180,
+      "status": "pending",
+      "last_ltp": 150.14
+    },
+    {
+      "created_date": "2026-03-05",
+      "symbol": "KEC",
+      "entry": 656.96,
+      "sl": 540.45,
+      "target": 889.98,
+      "qty": 12,
+      "status": "pending",
+      "last_ltp": 521.85
+    }
+  ]
+}
